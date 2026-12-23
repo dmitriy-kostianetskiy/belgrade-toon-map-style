@@ -5628,7 +5628,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -5684,7 +5688,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -5740,7 +5748,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -5797,7 +5809,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -5857,7 +5873,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -5927,7 +5947,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -6002,7 +6026,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -6045,7 +6073,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -6103,7 +6135,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -6161,7 +6197,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -6217,7 +6257,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -6273,7 +6317,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -6329,7 +6377,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
@@ -6384,7 +6436,11 @@
      "coalesce",
      [
       "get",
-      "name:ru"
+      "name:sr-Latn"
+     ],
+     [
+      "get",
+      "name:latin"
      ],
      [
       "get",
